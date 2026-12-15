@@ -30,8 +30,3 @@ flutter create .
 flutter pub get
 flutter run
 ```
-
-## Screenshots
-| Листа на испити | Детален преглед |
-|---|---|
-| ![list](screenshots/list.png) | ![detail](screenshots/detail.png) |
